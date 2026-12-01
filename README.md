@@ -174,6 +174,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0137-single-number-ii](https://github.com/igwizard16/DSA_prac/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/igwizard16/DSA_prac/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/igwizard16/DSA_prac/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/igwizard16/DSA_prac/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/igwizard16/DSA_prac/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/igwizard16/DSA_prac/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/igwizard16/DSA_prac/tree/master/0216-combination-sum-iii) |
@@ -403,6 +404,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0124-binary-tree-maximum-path-sum](https://github.com/igwizard16/DSA_prac/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/igwizard16/DSA_prac/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/igwizard16/DSA_prac/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/igwizard16/DSA_prac/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/igwizard16/DSA_prac/tree/master/0392-is-subsequence) |
 | [0403-frog-jump](https://github.com/igwizard16/DSA_prac/tree/master/0403-frog-jump) |
 | [0435-non-overlapping-intervals](https://github.com/igwizard16/DSA_prac/tree/master/0435-non-overlapping-intervals) |
