@@ -95,6 +95,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0160-intersection-of-two-linked-lists](https://github.com/igwizard16/DSA_prac/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/igwizard16/DSA_prac/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/igwizard16/DSA_prac/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/igwizard16/DSA_prac/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/igwizard16/DSA_prac/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/igwizard16/DSA_prac/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/igwizard16/DSA_prac/tree/master/0349-intersection-of-two-arrays) |
@@ -185,6 +186,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0216-combination-sum-iii](https://github.com/igwizard16/DSA_prac/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/igwizard16/DSA_prac/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/igwizard16/DSA_prac/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/igwizard16/DSA_prac/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/igwizard16/DSA_prac/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/igwizard16/DSA_prac/tree/master/0349-intersection-of-two-arrays) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/igwizard16/DSA_prac/tree/master/0373-find-k-pairs-with-smallest-sums) |
