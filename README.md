@@ -95,6 +95,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0160-intersection-of-two-linked-lists](https://github.com/igwizard16/DSA_prac/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/igwizard16/DSA_prac/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/igwizard16/DSA_prac/tree/master/0234-palindrome-linked-list) |
+| [0344-reverse-string](https://github.com/igwizard16/DSA_prac/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/igwizard16/DSA_prac/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/igwizard16/DSA_prac/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/igwizard16/DSA_prac/tree/master/0392-is-subsequence) |
@@ -441,6 +442,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0257-binary-tree-paths](https://github.com/igwizard16/DSA_prac/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/igwizard16/DSA_prac/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0316-remove-duplicate-letters](https://github.com/igwizard16/DSA_prac/tree/master/0316-remove-duplicate-letters) |
+| [0344-reverse-string](https://github.com/igwizard16/DSA_prac/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/igwizard16/DSA_prac/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/igwizard16/DSA_prac/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/igwizard16/DSA_prac/tree/master/0392-is-subsequence) |
