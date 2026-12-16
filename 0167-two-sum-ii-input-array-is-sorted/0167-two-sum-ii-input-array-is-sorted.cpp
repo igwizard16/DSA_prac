@@ -4,9 +4,8 @@ public:
         int n = numbers.size();
         int i = 0, j = n - 1;
 
-        int sum = 0;
         while(i < j){
-            sum = numbers[i] + numbers[j];
+            int sum = numbers[i] + numbers[j];
             if(sum == target) {
                 return {i + 1, j + 1};
                 break;
@@ -17,6 +16,6 @@ public:
             }
             else i++;
         }
-        return {i, j};
+        return {};
     }
 };
