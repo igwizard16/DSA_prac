@@ -102,6 +102,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0349-intersection-of-two-arrays](https://github.com/igwizard16/DSA_prac/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/igwizard16/DSA_prac/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/igwizard16/DSA_prac/tree/master/0455-assign-cookies) |
+| [0481-magical-string](https://github.com/igwizard16/DSA_prac/tree/master/0481-magical-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/igwizard16/DSA_prac/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/igwizard16/DSA_prac/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/igwizard16/DSA_prac/tree/master/0876-middle-of-the-linked-list) |
@@ -454,6 +455,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0402-remove-k-digits](https://github.com/igwizard16/DSA_prac/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/igwizard16/DSA_prac/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/igwizard16/DSA_prac/tree/master/0451-sort-characters-by-frequency) |
+| [0481-magical-string](https://github.com/igwizard16/DSA_prac/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/igwizard16/DSA_prac/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/igwizard16/DSA_prac/tree/master/0520-detect-capital) |
 | [0678-valid-parenthesis-string](https://github.com/igwizard16/DSA_prac/tree/master/0678-valid-parenthesis-string) |
