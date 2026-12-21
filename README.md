@@ -19,6 +19,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0160-intersection-of-two-linked-lists](https://github.com/igwizard16/DSA_prac/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/igwizard16/DSA_prac/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/igwizard16/DSA_prac/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/igwizard16/DSA_prac/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/igwizard16/DSA_prac/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/igwizard16/DSA_prac/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/igwizard16/DSA_prac/tree/master/0349-intersection-of-two-arrays) |
@@ -188,6 +189,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [0215-kth-largest-element-in-an-array](https://github.com/igwizard16/DSA_prac/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/igwizard16/DSA_prac/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/igwizard16/DSA_prac/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/igwizard16/DSA_prac/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/igwizard16/DSA_prac/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/igwizard16/DSA_prac/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/igwizard16/DSA_prac/tree/master/0347-top-k-frequent-elements) |
@@ -498,6 +500,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/igwizard16/DSA_prac/tree/master/0076-minimum-window-substring) |
+| [0219-contains-duplicate-ii](https://github.com/igwizard16/DSA_prac/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/igwizard16/DSA_prac/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/igwizard16/DSA_prac/tree/master/0424-longest-repeating-character-replacement) |
 | [0658-find-k-closest-elements](https://github.com/igwizard16/DSA_prac/tree/master/0658-find-k-closest-elements) |
