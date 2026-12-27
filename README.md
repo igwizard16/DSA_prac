@@ -143,6 +143,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [3870-count-commas-in-range](https://github.com/igwizard16/DSA_prac/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/igwizard16/DSA_prac/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/igwizard16/DSA_prac/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/igwizard16/DSA_prac/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -482,6 +483,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/igwizard16/DSA_prac/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/igwizard16/DSA_prac/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/igwizard16/DSA_prac/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3894-traffic-signal-color](https://github.com/igwizard16/DSA_prac/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -492,6 +494,7 @@ Focused on understanding patterns, optimizing solutions, and improving problem-s
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/igwizard16/DSA_prac/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/igwizard16/DSA_prac/tree/master/2073-time-needed-to-buy-tickets) |
 | [3360-stone-removal-game](https://github.com/igwizard16/DSA_prac/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/igwizard16/DSA_prac/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
